@@ -1,0 +1,11 @@
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /mnt/c/Users/nathu/Desktop/hadoop-setup/hadoop_try/datasets/target/scala-2.12/etlpipeline_2.12-0.1.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ClimateMasterETL$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /mnt/c/Users/nathu/Desktop/hadoop-setup/hadoop_try/datasets/target/scala-2.12/classes/ClimateMasterETL$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ClimateMasterETL.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /mnt/c/Users/nathu/Desktop/hadoop-setup/hadoop_try/datasets/target/scala-2.12/classes/ClimateMasterETL.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /mnt/c/Users/nathu/Desktop/hadoop-setup/hadoop_try/datasets/target/scala-2.12/classes/ETLPipeline$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /mnt/c/Users/nathu/Desktop/hadoop-setup/hadoop_try/datasets/target/scala-2.12/classes/ETLPipeline.class[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m
